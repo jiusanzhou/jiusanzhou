@@ -33,6 +33,7 @@ side_projects:
   - distro: Content distribution CLI — write once, publish everywhere
   - automagent: AI agent that controls your phone (Flutter)
   - k8s-rdma-device-plugin: RDMA device plugin for K8s
+  - 1hour.guide: Bilingual hands-on tutorials — learn anything in 1 hour
   - Multi-agent dev workflow (OpenClaw)
 
 mission: Build AI Ops tools and passive income systems —
